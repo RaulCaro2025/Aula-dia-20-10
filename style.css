@@ -1,0 +1,91 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+header{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+/* ==== Pseudoclasses ==== */
+
+nav a:hover {
+    text-decoration: underline;
+    color: rgb(255, 0, 0);
+    background-color: white;
+    padding:  10px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: grey;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: rgb(57, 68, 74);
+    
+}
+
+button:active {
+    background-color: rgb(0, 0, 0);
+}
+
+input {
+    padding: 8px;
+    border: 2px solid red;
+}
+
+input:focus {
+    border-color: darkgreen;
+    outline: none;
+}
+
+/* ==== Pseudoelementos ==== */
+
+.titulo-estilizado::before {
+ content: "⭐";
+ color: gold;
+}
+
+.titulo-estilizado::after {
+    content: "⭐";
+    color: gold;
+}
+
+.text::first-letter {
+    font-size: 2em;
+    color: red;
+    font-weight: bold;
+}
+
+.text::first-line {
+    font-weight: bold;
+    color: black;
+}
